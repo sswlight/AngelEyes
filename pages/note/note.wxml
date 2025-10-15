@@ -1,0 +1,76 @@
+<!--pages/note/note.wxml-->
+
+
+<!-- 盲人 -->
+<block>
+
+<!-- 图片展示部分 -->
+<view wx:if="{{addphoto}}"class="add-container">
+    <button
+    style="width:23px;z-index: 2;"
+      class="close-button"
+      catchtap="closePhoto"
+    >
+    <image src="/images/close.png" class="close-picture" mode="widthFix"></image>
+    </button>
+    <image src="{{addphoto}}" class="add-picture" mode="aspectFill"></image>
+  </view>
+  <!-- 文本输入框：可以手动输入，也可以语音识别输入 -->
+  <view class="head-container">
+  <image class="head-picture" src="/images/notes.png" mode="widthFix"></image>
+  <textarea
+    style="z-index: 1"
+    class='head-text' placeholder='请输入内容' value='{{content}}'
+    bindinput="updateContent"
+  ></textarea>
+  
+  </view>
+  <view class="tail-container">
+
+    <!-- 添加图片 -->
+    <button
+      style="width: 15vw;z-index: 2;"
+      class="add-button"
+      catchtap="addPhoto"
+      wx:if="{{!addphoto}}"
+    >
+    <image src="/images/add.png" class="add-button-picture" mode="widthFix" ></image>
+    </button>
+
+    
+
+  <!-- 语音按钮 touchStart手指触摸开始 touchEnd手指触摸结束 -->
+    <button
+      class="record-button"
+      bindtouchstart="touchStart" bindtouchend="touchEnd"
+    >
+    <image src="/images/microphone.png" class="record-picture" mode="widthFix" wx:if="{{recordState == 0 || recordState == 3}}"></image>
+    <image src="/images/microphone-active.png" class="record-picture" mode="widthFix" wx:if="{{recordState == 1}}"></image>
+    <image src="/images/microphone-unactive.png" class="record-picture" mode="widthFix" wx:if="{{recordState == 2}}"></image>
+    </button>
+
+    <text class="record-text" wx:if="{{recordState == 0 || recordState == 3}}">按住 说话</text>
+      <text class="record-text" wx:if="{{recordState == 1}}">松开 结束</text>
+      <text class="record-text" wx:if="{{recordState == 2}}">语音识别中...</text>
+
+    <button
+    style="width:20vw" class="left-button"
+      bindtap="deleteRecord"
+      wx:if="{{content}}"
+    >
+    <image src="/images/delete.png" class="bottom-picture" mode="widthFix"></image>
+    </button>
+
+    <button
+    style="width:20vw" class="right-button"
+      bindtap="sendRecord"
+      wx:if="{{content}}"
+    >
+    <image src="/images/send.png" class="bottom-picture" mode="widthFix"></image>
+    </button>
+
+  </view>
+</block>
+<block wx:if="{{userInfo.role == '志愿者'}}">
+  <text class="tip-text">2</text>
+</block>

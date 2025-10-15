@@ -1,0 +1,32 @@
+<!--pages/connect/connect.wxml-->
+<view class="container">
+<view class="task-container">
+  <view class="task-picture" bindtap="preview">
+    <image src="{{photo}}" mode="aspectFill"></image>
+  </view>
+  <view class="task-text">
+    <text class="task-title">{{text}}</text>
+    <text>日期：{{date}}</text>
+    <text>请求人：{{username}}</text>
+    <text>手机号码：{{phonenumber}}</text>
+  </view>
+</view>
+  <view class="help-container"wx:if="{{helper != ''}}">
+    <text class="text">{{helper}}  提供了帮助</text>
+  </view>
+  <view class="done-container"wx:if="{{done != 0}}">
+    <text class="text">请求已完成</text>
+  </view>
+  <button style="width: 90vw;" class="button" bindtap="help" wx:if="{{userInfo.role=='志愿者'&&helper == ''}}">
+    <text class="button-text">帮助ta！</text>
+  </button>
+  <button style="width: 90vw;" class="done-button" wx:if="{{userInfo.role=='志愿者'&&helper != ''}}">
+    <text class="button-text">已帮助</text>
+  </button>
+  <button style="width: 90vw;" class="button" bindtap="done" wx:if="{{userInfo.role=='盲人'&&done==0}}">
+    <text class="button-text">已收到帮助</text>
+  </button>
+  <button style="width: 90vw;" class="done-button" wx:if="{{userInfo.role=='盲人'&&done!= 0}}">
+    <text class="button-text">已完成</text>
+  </button>
+</view>

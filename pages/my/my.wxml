@@ -1,0 +1,51 @@
+<!--pages/my/my.wxml-->
+<!-- 未登录界面 -->
+<block wx:if="{{!userInfo}}">
+  <!-- 登录与注册区域 -->
+  <view class="container">
+
+    <image src="/images/my/contact-filled.png" class="picture" mode="widthFix"></image>
+
+    <button class="button" bindtap="login">一键登录</button>
+    <button class="button" bindtap="register">立即注册</button>
+
+    <text class="text">登录后享受天使之眼服务</text>
+
+  </view>
+</block>
+
+
+<!-- 登陆界面 -->
+<block wx:else>
+  <!-- 头像昵称区域 -->
+  <view class="top-box">
+    <image src="{{userInfo.avatarUrl}}" class="avatar"></image>
+    <view class="nickname">{{userInfo.username}}</view>
+  </view>
+
+  <!-- 面板区域 -->
+  <view class="panel">
+    <view class="panel-list-item">
+      <text>联系客服</text>
+      <image src="/images/my/arrow.png"></image>
+    </view>
+
+      <!-- 只有志愿者可见 -->
+  <view class="panel-list-item" bindtap="goToHistory" wx:if="{{userInfo.role === '志愿者'}}">
+    <text>帮扶记录</text>
+    <image src="/images/my/arrow.png"></image>
+  </view>
+  
+    <view class="panel-list-item">
+      <text>设置</text>
+      <image src="/images/my/arrow.png"></image>
+    </view>
+
+    <view class="panel-list-item" bindtap="logout">
+      <text>退出登录</text>
+      <image src="/images/my/arrow.png"></image>
+    </view>
+  </view>
+
+</block>
+

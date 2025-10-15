@@ -1,0 +1,83 @@
+.page {
+  background-color: #f8f8f8;
+}
+/* 未登录 */
+/* 容器样式 */
+.container {
+  height: 900rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+/* 图标的样式 */
+.picture{
+  width: 150rpx;
+  margin-bottom: 16rpx;
+}
+/* 按钮的样式 */
+.button {
+  width: 90%;
+  border-radius: 100px;
+  margin: 15px 0;
+  background-color: #2c2c2c;
+  color: #f8f8f8;
+}
+/* 按钮下方提示消息的样式 */
+.text {
+  font-size: 12px;
+  color: gray;
+}
+
+
+/* 已登录 */
+/* 用户信息样式 */
+.top-box {
+  height: 400rpx;
+  background-color: #2c2c2c;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 用户头像样式 */
+.top-box .avatar {
+  display: block;
+  width: 90px;
+  height: 90px;
+  border-radius: 45px;
+  border: 2px solid white;
+  box-shadow: 0 1px 5px black;
+}
+
+/* 用户昵称样式 */
+.top-box .nickname {
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+/* 面板样式设置 */
+.panel {
+  background-color: white;
+  border-radius: 3px;
+}
+/* 面板条目设置 */
+.panel-list-item {
+  height: 45px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 15px;
+  padding: 0 10px;
+}
+
+/* 箭头样式 */
+.panel-list-item image {
+  width: 60rpx;
+  height: 60rpx;
+}

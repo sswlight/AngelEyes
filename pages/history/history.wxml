@@ -1,0 +1,35 @@
+
+<!-- 未登录 -->
+<block wx:if="{{!userInfo}}">
+  <view class="unlogin-container">
+    <image src="/images/error.png" class="unlogin-picture" mode="widthFix"></image>
+    <text class="unlogin-text">登录以查看更多信息</text>
+  </view>
+</block>
+<block wx:else="{{userInfo}}">
+<!-- 已登录 -->
+<!-- 列表部分 -->
+<scroll-view class="scroll"scrollY="true" bindscrolltolower="Reachbottom">
+  <view wx:if="{{tasklist.length === 0}}" class="no-task-message">
+    目前尚无帮扶记录
+  </view>
+<view style="z-index: 1"class="list-container" wx:for="{{tasklist}}"wx:key="date">
+  <view class="list-picture">
+    <image src="{{item.photo}}" mode="aspectFill"></image>
+  </view>
+  <view class="list-text">
+    <text class="list-title">{{item.text}}</text>
+    <text>日期：{{item.date}}</text>
+    <text>请求人：{{item.user.username}}</text>
+    <text>电话号码：{{item.user.phonenumber}}</text>
+  </view>
+  <view class="check-view">
+  <navigator class="check-container" url="/pages/connect/connect?photo={{item.photo}}&text={{item.text}}&date={{item.date}}&username={{item.username}}&phonenumber={{item.user.phonenumber}}&id={{item._id}}&helper={{item.helper}}">
+    <image class="check-picture" src="/images/check.png" mode="widthFix" wx:if="{{item.check == 'not check'}}"></image>
+    <image class="check-picture" src="/images/checked.png" mode="widthFix" wx:if="{{item.check == 'check'}}"></image>
+  </navigator>
+  </view>
+</view>
+</scroll-view>
+
+</block>

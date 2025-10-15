@@ -1,0 +1,22 @@
+<!--pages/register/register.wxml-->
+<view class="container">
+  <button class="avatar-wrapper" open-type="chooseAvatar" bind:chooseavatar="onChooseAvatar">
+    <image src="{{avatarUrl}}" class="picture" mode="widthFix"></image>
+    </button>
+    <!-- 用户名输入框 -->
+    <input class="input" type="nickname" placeholder="用户名" bindinput="inputUsername" />
+    <!-- 手机号码输入框 -->
+    <input class="input" type="phonenumber" placeholder="手机号码" bindinput="inputPhonenumber" />
+    <!-- 密码输入框 -->
+    <input class="input" type="password" placeholder="密码" bindinput="inputPassword" />
+    <!-- 身份选择框 -->
+    <select 
+      bind:handleChange="listener"
+	    nowId="{{curfId}}"
+    	nameList="{{identity}}" 
+    	model:nowName="{{curName}}" 
+	    placeholder="请选择身份" >
+  </select>
+  
+    <button class="button" bindtap="register">注册</button>
+  </view>

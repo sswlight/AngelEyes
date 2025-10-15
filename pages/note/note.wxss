@@ -1,0 +1,137 @@
+/* pages/note/note.wxss */
+.page {
+  background-color: #f8f8f8;
+  height: 100vh;
+
+}
+
+
+/* 已登录 */
+/* 按钮下方提示消息的样式 */
+.head-container{
+  height: 1550rpx;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.head-picture{
+  height:300px;
+  width:300px;
+  position: absolute;
+  top:10px;
+  left:30px;
+}
+.head-text{
+  position:absolute;
+  top:50vh;
+  font-size: medium;
+  width: 100%;
+  height: calc(100vh / 5);
+  box-sizing: border-box;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+   /* 添加边框 */
+   padding: 20rpx;
+   border: 1rpx solid #efefef;
+   /* 圆角样式 */
+   border-radius: 30rpx;
+   margin: 20rpx;
+   /* 盒子阴影 */
+   box-shadow: 1rpx 1rpx 15rpx #ddd;
+}
+.tail-container {
+  width: 100vw;
+  height: 100vh;
+}
+.record-text {
+  font-weight: bold;
+  font-size: 15px;
+  color: rgb(26, 26, 26);
+  position: fixed; /* 将按钮固定 */
+  bottom: 25px; /* 与底部的距离 */
+  left: 50%; /* 水平居中 */
+  transform: translateX(-50%);
+}
+.record-button{
+  position: absolute;
+  left: 50%;
+  bottom: 10%;
+  transform: translateX(-50%);
+  border: none;
+  background: transparent;
+  padding: 0;
+}
+.record-picture {
+  width: 100px; 
+  height: auto;
+}
+
+.left-button {
+  position: absolute;
+  left: 70rpx;
+  bottom: 135rpx;
+  padding: 10px;
+  background-color: rgb(255, 255, 255); /* 按钮背景半透明，可按需调整 */
+  border-radius: 5px; /* 按钮圆角，可按需调整 */
+  cursor: pointer; /* 鼠标悬停显示指针，小程序端模拟点击效果 */
+  width: 80px; 
+}
+.right-button {
+  position: absolute;
+  right: 75rpx;
+  bottom: 130rpx;
+  padding: 10px;
+  background-color: rgb(255, 255, 255); /* 按钮背景半透明，可按需调整 */
+  border-radius: 5px; /* 按钮圆角，可按需调整 */
+  cursor: pointer; /* 鼠标悬停显示指针，小程序端模拟点击效果 */
+  width: 80px; 
+}
+.bottom-picture {
+  width: 60px;
+  height: 60px;
+}
+
+.add-button{
+  position: absolute;
+  right: 1rpx;
+  bottom: 410rpx;
+  padding: 10px;
+  background-color:#00000000; 
+  border-radius: 5px; /* 按钮圆角，可按需调整 */
+  cursor: pointer; /* 鼠标悬停显示指针，小程序端模拟点击效果 */
+  
+}
+.add-button-picture{
+  width: 30px;
+  height: 30px;
+}
+.add-container{
+  background-color: #00000000;
+  position:absolute;
+  right:70vw;
+  left:2vw;
+  top:39vh;
+  bottom:41vh;
+}
+.add-picture{
+  width: 80px;
+  height: 80px;
+  border-radius: 20px;
+}
+.close-button{
+  padding:1rpx;
+  border-radius:50%;
+  position: absolute;
+  left:16vw;
+  top:0;
+  height:23px;
+  background-color:#00000060; 
+}
+.close-picture{
+  width: 20px;
+  height: 20px;
+}
+
+
+

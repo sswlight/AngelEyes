@@ -1,0 +1,97 @@
+/* pages/list/list.wxss */
+/* 未登录 */
+/* 未登录容器样式 */
+.unlogin-container {
+  height: 900rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+/* 未登录图标的样式 */
+.unlogin-picture {
+  width: 300rpx;
+  margin-bottom: 13rpx;
+}
+/* 未登录文本样式 */
+.unlogin-text {
+  font-weight: bold;
+  font-size: 15px;
+  color: rgb(116, 116, 116);
+}
+.scroll{
+  width: 100vw;
+  height: 100vh;
+}
+.list-container {
+  display: flex;
+  /* 添加边框 */
+  padding: 20rpx;
+  border: 1rpx solid #c5c5c5;
+  /* 圆角样式 */
+  border-radius: 10rpx;
+  margin: 20rpx;
+  /* 盒子阴影 */
+  box-shadow: 1rpx 1rpx 15rpx rgb(150, 150, 150);
+}
+.list-picture image {
+  width: 250rpx;
+  height: 250rpx;
+  display: block;
+  margin-right: 20rpx;
+}
+.list-text{
+  display: flex;
+  /* 纵向布局 */
+  flex-direction: column;
+  justify-content: space-around;
+  font-size: 24rpx;
+}
+.list-title{
+  /* 文本加粗 */
+  font-weight: bold;
+}
+
+.add-container{
+  width: 100vw;
+  height: 100vh;
+}
+.add-button{
+  position: fixed;
+  right: 40rpx;
+  bottom: 30rpx;
+  padding: 10px;
+  background-color:#00000000; 
+  border-radius: 5px; /* 按钮圆角，可按需调整 */
+  cursor: pointer; /* 鼠标悬停显示指针，小程序端模拟点击效果 */
+  
+}
+.add-picture{
+  width: 90px;
+  height: 90px;
+}
+.check-view{
+  position:absolute;
+  left:85vw;
+}
+.check-container{
+  /* background-color: aqua; */
+  position: relative;
+  top:90px;
+  height:5vh;
+}
+.check-picture{
+  width:30px;
+  height:30px;
+}
+.no-task-message {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; 
+  font-size: 18px;
+  color: #888;
+  text-align: center;
+}

@@ -1,0 +1,102 @@
+/* pages/connect/connect.wxss */
+.container {
+  display: flex;
+  height:95vh;
+  /* 添加边框 */
+  padding: 20rpx;
+  border: 1rpx solid #c5c5c5;
+  /* 圆角样式 */
+  border-radius: 10rpx;
+  margin: 20rpx;
+  /* 盒子阴影 */
+  box-shadow: 1rpx 1rpx 15rpx rgb(150, 150, 150);
+}
+.task-container {
+  display: flex;
+  /* 添加边框 */
+  padding: 20rpx;
+  border: 1rpx solid #c5c5c5;
+  /* 圆角样式 */
+  border-radius: 10rpx;
+  margin: 20rpx;
+  /* 盒子阴影 */
+  box-shadow: 1rpx 1rpx 15rpx rgb(150, 150, 150);
+}
+.task-picture image {
+  width: 250rpx;
+  height: 250rpx;
+  display: block;
+  margin-right: 20rpx;
+}
+.task-text{
+  display: flex;
+  /* 纵向布局 */
+  flex-direction: column;
+  justify-content: space-around;
+  font-size: 24rpx;
+}
+.task-title{
+  /* 文本加粗 */
+  font-weight: bold;
+}
+
+.help-container{
+  position:absolute;
+  top:28vh;
+  height:7vh;
+  width:78vw;
+  background-color: #00794b;
+  /* 添加边框 */
+  padding: 20rpx;
+  border: 1rpx solid #00b670;
+  /* 圆角样式 */
+  border-radius: 10rpx;
+  margin: 20rpx;
+  /* 盒子阴影 */
+  box-shadow: 1rpx 1rpx 15rpx rgb(90, 99, 84);
+}
+.done-container{
+  position:absolute;
+  top:40vh;
+  height:7vh;
+  width:78vw;
+  background-color: #dda42a;
+  /* 添加边框 */
+  padding: 20rpx;
+  border: 1rpx solid #f3b93c;
+  /* 圆角样式 */
+  border-radius: 10rpx;
+  margin: 20rpx;
+  /* 盒子阴影 */
+  box-shadow: 1rpx 1rpx 15rpx rgb(131, 124, 99);
+}
+.text{
+  position: relative;
+  left:20px;
+  top:12px;
+  font-size:larger;
+  font-weight: 1000;
+  color: #ffffff;
+}
+.button {
+  height:70px;
+  border-radius: 100px;
+  margin: 15px 0;
+  background-color: #2c2c2c;
+  color: #f8f8f8;
+}
+.done-button{
+  height:70px;
+  border-radius: 100px;
+  margin: 15px 0;
+  background-color: #797979;
+  color: #f8f8f8;
+}
+.button-text{
+  position: relative;
+  left:10px;
+  top:12px;
+  font-size:larger;
+  font-weight: 1000;
+  color: #ffffff;
+}
